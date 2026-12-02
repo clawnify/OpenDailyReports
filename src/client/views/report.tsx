@@ -21,6 +21,8 @@ import { ReportDialog } from "@/components/report-form";
 import { PhotoGrid } from "@/components/photos";
 import { EmptyState, Panel, qty, ReportBadge, Skeleton } from "@/components/shared";
 
+const SOURCE: Record<string, string> = { whatsapp: "WhatsApp", email: "Email", app: "Written in the app", other: "" };
+
 export function ReportPage({ id }: { id: string }) {
   const { data: r, error } = useData<Report>(`/api/reports/${id}`);
   const [editing, setEditing] = useState(false);
@@ -160,7 +162,7 @@ export function ReportPage({ id }: { id: string }) {
           </Panel>
 
           {r.source_text && (
-            <Panel title="What the foreman sent" meta={r.source}>
+            <Panel title="What the foreman sent" meta={SOURCE[r.source] ?? r.source}>
               <Text value={r.source_text} className="text-muted-foreground" />
             </Panel>
           )}

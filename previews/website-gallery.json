@@ -1,0 +1,30 @@
+[
+  {
+    "src": "previews/approve.png",
+    "alt": "Conceptual daily report for Route 12 resurfacing on Wed 2 Dec 2026, filed by Marco Ferri and marked To approve: binder course 1,050 m² and traffic management 3 %, weather dry until 15:00 then drizzle, with a pointer pressing Approve. Behind it, the message the foreman sent on WhatsApp that the draft was made from.",
+    "caption": "The foreman sends their day; it arrives as a draft to approve.",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "src": "previews/correction.png",
+    "alt": "Conceptual approved correction of the Route 12 report for Mon 23 Nov 2026: milling 1,410 m² instead of 4,100 m², with the note that 410 m of a 3.44 m lane had been entered as 4,100 m², and the banner saying it is approved and part of the record. Behind it, the original report marked Corrected, with the banner saying a correction replaced it and it no longer counts in any total.",
+    "caption": "An approved report never changes; a correction replaces it in every total.",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "src": "previews/progress.png",
+    "alt": "Conceptual Progress tab of the Route 12 resurfacing site: each contract item with its contract quantity, the quantity done to date from approved reports and a bar with the percent: milling 7,010 of 28,000 m² (25%), binder course 8,000 m² (28.6%) with 1,050 m² still in drafts, wearing course and road markings not started, traffic management as a lump sum at 40% with 3% in drafts.",
+    "caption": "Progress per contract item, counted from approved reports only.",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "src": "previews/foremen.png",
+    "alt": "Conceptual form for adding a foreman, Dana Kowalski, with the phone field focused as the number is typed and the sites they report for ticked: Mill Lane water main replacement. Behind it, the foremen list with each phone number and site, where Tom Hale is on two active sites and marked as asked each time.",
+    "caption": "Foremen need no account: their phone number finds their site.",
+    "width": 1600,
+    "height": 1000
+  }
+]

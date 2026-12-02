@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="readme-banner-dark.png" />
+  <img src="readme-banner.png" alt="OpenDailyReports: a daily report for a road resurfacing site, drafted from the foreman's message and waiting for the office to approve it" width="100%" />
+</picture>
+
 # OpenDailyReports
 
 Construction daily reports for every site: drafted from what the foremen send
@@ -6,6 +11,16 @@ from their phone, approved by the office, and locked once approved.
 An open-source app template provided by [Clawnify.com](https://clawnify.com).
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenDailyReports)
+
+## See it in action
+
+Conceptual UI illustrations of the app's main capabilities, with fictional example data. Open an image to see the details.
+
+| From a message to a draft | Approved means locked |
+|---|---|
+| [![A daily report drafted from what the foreman sent, waiting for approval](previews/approve.png)](previews/approve.png) | [![An approved correction that replaces the original report in every total](previews/correction.png)](previews/correction.png) |
+| **Progress from the record** | **Foremen by phone number** |
+| [![Progress per contract item from approved reports, with drafts shown apart](previews/progress.png)](previews/progress.png) | [![Adding a foreman with their phone number and the sites they report for](previews/foremen.png)](previews/foremen.png) |
 
 ## What it does
 
