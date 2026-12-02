@@ -1,0 +1,22 @@
+{
+  "shots": [
+    {
+      "name": "report",
+      "caption": "Today's draft from the foreman: crew, machines, weather as reported, quantities per item, and the message it came from.",
+      "steps": [{ "click": { "text": "Marco Ferri" } }]
+    },
+    {
+      "name": "progress",
+      "caption": "Progress per contract item from approved reports, for any period.",
+      "steps": [
+        { "click": { "text": "Route 12 resurfacing, km 10 to 14" } },
+        { "click": { "text": "Progress", "selector": "[role=tab]" } }
+      ]
+    },
+    {
+      "name": "foremen",
+      "caption": "Who reports from which number, for which sites.",
+      "steps": [{ "click": { "text": "Foremen" } }]
+    }
+  ]
+}

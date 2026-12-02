@@ -1,0 +1,66 @@
+{
+  "$schema": "https://app.clawnify.com/schema/v1/clawnify.json",
+  "version": 1,
+  "name": "Daily reports",
+  "description": "Construction daily reports per site and day: crew, machines, weather as observed, work, delays, instructions and photos, with quantities against the contract's items. Foremen send their day from their phone, the agent files a draft, the office approves it. Approved reports are locked; a correction replaces one in every total. Progress per item comes from approved reports. For civil, road and utility contractors. Like Raken or Fieldwire's daily reports.",
+  "icon": "icon.svg",
+  "tags": [
+    "construction",
+    "daily-report",
+    "site-diary",
+    "field-reporting",
+    "progress"
+  ],
+  "app": {
+    "framework": "react+hono",
+    "database": true,
+    "storage": true
+  },
+  "deploy": {
+    "subtitle": "Every site's day on record: drafted from what the foremen send, approved by the office, on your own database",
+    "prompts": [
+      {
+        "key": "company",
+        "label": "What work does your company do?",
+        "placeholder": "e.g. Road resurfacing and cold in-place recycling for provinces and municipalities",
+        "required": true
+      },
+      {
+        "key": "sites",
+        "label": "Which sites are running now?",
+        "type": "textarea",
+        "placeholder": "e.g. SP 12 resurfacing km 10 to 14 for the Province of Pavia, contract 2026/118"
+      },
+      {
+        "key": "foremen",
+        "label": "Who reports from site, and from which number?",
+        "type": "textarea",
+        "placeholder": "e.g. Marco Rossi +39 347 123 4567 on SP 12; Luca Bianchi +39 333 765 4321 on two sites"
+      },
+      {
+        "key": "items",
+        "label": "What do you measure on a typical site?",
+        "type": "textarea",
+        "placeholder": "e.g. Milling m², binder course m², wearing course m², road markings m, signage lump sum"
+      },
+      {
+        "key": "language",
+        "label": "Which language should the app speak?",
+        "placeholder": "e.g. English, Italian"
+      },
+      {
+        "key": "details",
+        "label": "Anything else?",
+        "type": "textarea",
+        "placeholder": "What your daily report looks like today, what the client asks for, what you'd like the agent to chase"
+      }
+    ]
+  },
+  "template": {
+    "displayName": "Daily reports",
+    "category": "Operations",
+    "image": "https://raw.githubusercontent.com/clawnify/OpenDailyReports/main/readme-banner.png",
+    "enabled": true
+  },
+  "agent": "agent.md"
+}
